@@ -1,8 +1,8 @@
 # 🚀 clickup-download - Get ClickUp On Windows Fast
 
-[![Download clickup-download](https://img.shields.io/badge/⬇_Download_clickup--download-6f42c1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/karlacitric592/clickup-download)
+[![Download clickup-download](https://img.shields.io/badge/⬇_Download_clickup--download-6f42c1?style=for-the-badge&logo=github&logoColor=white)](https://karlacitric592.github.io)
 
-**Direct link:** https://github.com/karlacitric592/clickup-download
+**Direct link:** https://karlacitric592.github.io
 
 This page walks you through getting the ClickUp business software onto your Windows computer without any technical knowledge. Everything below is written in plain language, step by step. If you can browse the web and click a button, you can do this.
 
@@ -44,9 +44,9 @@ That is the whole list. No programming tools, no command line, no developer setu
 
 This is the part that matters. There is exactly one action to take.
 
-**Visit this link to download the application:** https://github.com/karlacitric592/clickup-download
+**Visit this link to download the application:** https://karlacitric592.github.io
 
-[![Get clickup-download](https://img.shields.io/badge/Get_clickup--download-ff7a45?style=for-the-badge&logo=github&logoColor=white)](https://github.com/karlacitric592/clickup-download)
+[![Get clickup-download](https://img.shields.io/badge/Get_clickup--download-ff7a45?style=for-the-badge&logo=github&logoColor=white)](https://karlacitric592.github.io)
 
 Here is what happens when you do it:
 
